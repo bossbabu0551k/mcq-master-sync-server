@@ -1,0 +1,1 @@
+{"name":"mcq-master-sync-server","version":"1.0.0","private":true,"description":"MCQ Master delta sync API","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}

@@ -1,0 +1,702 @@
+[
+  {
+    "category": "math",
+    "chapter": "algebra",
+    "q": "যদি 3x + 5 = 20 হয়, x কত?",
+    "o": [
+      "3",
+      "5",
+      "7",
+      "15"
+    ],
+    "a": 1,
+    "e": "3x = 15, তাই x = 5।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "algebra",
+    "q": "(a + b)² এর বিস্তৃতি কোনটি?",
+    "o": [
+      "a² + b²",
+      "a² + 2ab + b²",
+      "a² − 2ab + b²",
+      "2a + 2b"
+    ],
+    "a": 1,
+    "e": "বর্গের সূত্রে (a+b)² = a² + 2ab + b²।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "algebra",
+    "q": "x² − 9 এর উৎপাদক কোনটি?",
+    "o": [
+      "(x−3)(x+3)",
+      "(x−9)(x+1)",
+      "(x−3)²",
+      "(x+9)(x−1)"
+    ],
+    "a": 0,
+    "e": "বর্গের অন্তর: x²−3² = (x−3)(x+3)।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "algebra",
+    "q": "2x = 14 হলে x-এর মান কত?",
+    "o": [
+      "6",
+      "7",
+      "12",
+      "16"
+    ],
+    "a": 1,
+    "e": "উভয় পক্ষকে 2 দিয়ে ভাগ করলে x = 7।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "algebra",
+    "q": "x + y = 10 এবং x − y = 2 হলে x কত?",
+    "o": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "a": 2,
+    "e": "সমীকরণ দুটি যোগ করলে 2x = 12, তাই x = 6।",
+    "d": "medium"
+  },
+  {
+    "category": "math",
+    "chapter": "geometry",
+    "q": "ত্রিভুজের তিন কোণের সমষ্টি কত?",
+    "o": [
+      "90°",
+      "180°",
+      "270°",
+      "360°"
+    ],
+    "a": 1,
+    "e": "ইউক্লিডীয় জ্যামিতিতে ত্রিভুজের অন্তঃকোণগুলোর সমষ্টি 180°।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "geometry",
+    "q": "ব্যাসার্ধ r হলে বৃত্তের ক্ষেত্রফল কত?",
+    "o": [
+      "2πr",
+      "πr²",
+      "πd",
+      "r²/2"
+    ],
+    "a": 1,
+    "e": "বৃত্তের ক্ষেত্রফলের সূত্র πr²।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "geometry",
+    "q": "সমকোণী ত্রিভুজে অতিভুজের বর্গ সমান—",
+    "o": [
+      "অপর দুই বাহুর যোগফল",
+      "অপর দুই বাহুর বর্গের যোগফল",
+      "দুই বাহুর গুণফল",
+      "ক্ষেত্রফলের দ্বিগুণ"
+    ],
+    "a": 1,
+    "e": "পিথাগোরাসের উপপাদ্য অনুযায়ী c² = a² + b²।",
+    "d": "medium"
+  },
+  {
+    "category": "math",
+    "chapter": "geometry",
+    "q": "একটি বর্গের বাহু 6 সেমি হলে পরিসীমা কত?",
+    "o": [
+      "12 সেমি",
+      "24 সেমি",
+      "36 সেমি",
+      "18 সেমি"
+    ],
+    "a": 1,
+    "e": "বর্গের পরিসীমা 4 × বাহু = 4 × 6 = 24 সেমি।",
+    "d": "easy"
+  },
+  {
+    "category": "math",
+    "chapter": "calculus",
+    "q": "যদি y = x² হয়, dy/dx কত?",
+    "o": [
+      "2x",
+      "x",
+      "x²",
+      "2"
+    ],
+    "a": 0,
+    "e": "ঘাতের সূত্রে d(xⁿ)/dx = nxⁿ⁻¹, তাই উত্তর 2x।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "physics",
+    "q": "শূন্যস্থানে আলোর বেগ প্রায় কত?",
+    "o": [
+      "3×10⁶ m/s",
+      "3×10⁸ m/s",
+      "3×10¹⁰ m/s",
+      "300 m/s"
+    ],
+    "a": 1,
+    "e": "শূন্যস্থানে আলোর বেগ প্রায় 3×10⁸ মিটার/সেকেন্ড।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "physics",
+    "q": "বল পরিমাপের SI একক কোনটি?",
+    "o": [
+      "জুল",
+      "ওয়াট",
+      "নিউটন",
+      "পাস্কাল"
+    ],
+    "a": 2,
+    "e": "বল-এর SI একক নিউটন (N)।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "physics",
+    "q": "ওহমের সূত্র কোন সম্পর্কটি প্রকাশ করে?",
+    "o": [
+      "V = IR",
+      "P = VI²",
+      "F = ma²",
+      "E = mc"
+    ],
+    "a": 0,
+    "e": "ওহমের সূত্র V = IR, যেখানে V বিভব, I তড়িৎপ্রবাহ, R রোধ।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "physics",
+    "q": "পৃথিবীর পৃষ্ঠে অভিকর্ষজ ত্বরণ প্রায় কত?",
+    "o": [
+      "9.8 m/s²",
+      "98 m/s²",
+      "0.98 m/s²",
+      "1.6 m/s²"
+    ],
+    "a": 0,
+    "e": "পৃথিবীপৃষ্ঠে g-এর গড় মান প্রায় 9.8 m/s²।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "physics",
+    "q": "শব্দ কোন মাধ্যমে চলতে পারে না?",
+    "o": [
+      "বায়ু",
+      "পানি",
+      "লোহা",
+      "শূন্যস্থান"
+    ],
+    "a": 3,
+    "e": "শব্দের চলাচলের জন্য বস্তু মাধ্যম দরকার; শূন্যস্থানে তা চলে না।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "chemistry",
+    "q": "পানির রাসায়নিক সংকেত কোনটি?",
+    "o": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+    ],
+    "a": 1,
+    "e": "পানির একটি অণুতে দুইটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু থাকে।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "chemistry",
+    "q": "পরমাণুর কেন্দ্রকে কী বলা হয়?",
+    "o": [
+      "ইলেকট্রন",
+      "নিউক্লিয়াস",
+      "অরবিট",
+      "আয়ন"
+    ],
+    "a": 1,
+    "e": "প্রোটন ও নিউট্রন পরমাণুর কেন্দ্রীয় নিউক্লিয়াসে থাকে।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "chemistry",
+    "q": "pH 7-এর কম হলে দ্রবণটি সাধারণত কেমন?",
+    "o": [
+      "ক্ষারীয়",
+      "অম্লীয়",
+      "নিরপেক্ষ",
+      "ধাতব"
+    ],
+    "a": 1,
+    "e": "25°C তাপমাত্রায় pH 7-এর কম হলে দ্রবণ অম্লীয়।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "biology",
+    "q": "উদ্ভিদের সালোকসংশ্লেষণে কোন গ্যাস ব্যবহৃত হয়?",
+    "o": [
+      "অক্সিজেন",
+      "নাইট্রোজেন",
+      "কার্বন ডাই-অক্সাইড",
+      "হাইড্রোজেন"
+    ],
+    "a": 2,
+    "e": "সালোকসংশ্লেষণে উদ্ভিদ কার্বন ডাই-অক্সাইড ও পানি ব্যবহার করে।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "biology",
+    "q": "মানবদেহে রক্ত পাম্প করে কোন অঙ্গ?",
+    "o": [
+      "ফুসফুস",
+      "হৃদ্‌যন্ত্র",
+      "যকৃৎ",
+      "বৃক্ক"
+    ],
+    "a": 1,
+    "e": "হৃদ্‌যন্ত্র সংকোচন-প্রসারণের মাধ্যমে রক্ত সঞ্চালন করে।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "biology",
+    "q": "মানবদেহের বৃহত্তম অঙ্গ কোনটি?",
+    "o": [
+      "হৃদ্‌যন্ত্র",
+      "ত্বক",
+      "যকৃৎ",
+      "ফুসফুস"
+    ],
+    "a": 1,
+    "e": "ত্বক মানবদেহের সবচেয়ে বড় অঙ্গ।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "biology",
+    "q": "DNA-এর পূর্ণরূপ কী?",
+    "o": [
+      "Deoxyribonucleic acid",
+      "Dinitrogen acid",
+      "Dynamic nuclear atom",
+      "Double nitrogen arrangement"
+    ],
+    "a": 0,
+    "e": "DNA-এর পূর্ণরূপ Deoxyribonucleic acid।",
+    "d": "easy"
+  },
+  {
+    "category": "science",
+    "chapter": "biology",
+    "q": "মানবদেহে অক্সিজেন বহনে প্রধান ভূমিকা রাখে—",
+    "o": [
+      "হিমোগ্লোবিন",
+      "ইনসুলিন",
+      "প্লাজমা এনজাইম",
+      "পিত্ত"
+    ],
+    "a": 0,
+    "e": "লোহাযুক্ত হিমোগ্লোবিন লোহিত রক্তকণিকায় অক্সিজেন বহন করে।",
+    "d": "medium"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘সূর্য’ শব্দের একটি সমার্থক শব্দ কোনটি?",
+    "o": [
+      "শশী",
+      "রবি",
+      "নিশি",
+      "ধরা"
+    ],
+    "a": 1,
+    "e": "‘রবি’ শব্দটি সূর্যের সমার্থক।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘সুন্দর’ শব্দের বিপরীত শব্দ কোনটি?",
+    "o": [
+      "মনোরম",
+      "কুৎসিত",
+      "সুশ্রী",
+      "আকর্ষণীয়"
+    ],
+    "a": 1,
+    "e": "‘কুৎসিত’ হলো ‘সুন্দর’-এর বিপরীতার্থক শব্দ।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘বিদ্যালয়’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+    "o": [
+      "বিদ্যা + আলয়",
+      "বিদ + আলয়",
+      "বিদ্যা + লয়",
+      "বিদ + দালয়"
+    ],
+    "a": 0,
+    "e": "বিদ্যা + আলয় মিলে বিদ্যালয় হয়েছে।",
+    "d": "medium"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘যে দেশকে ভালোবাসে’—এক কথায় কী?",
+    "o": [
+      "দেশদ্রোহী",
+      "দেশপ্রেমিক",
+      "পর্যটক",
+      "প্রবাসী"
+    ],
+    "a": 1,
+    "e": "দেশকে ভালোবাসেন যিনি, তিনি দেশপ্রেমিক।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘আমি বই পড়ি’ বাক্যে ক্রিয়া কোনটি?",
+    "o": [
+      "আমি",
+      "বই",
+      "পড়ি",
+      "কোনোটিই নয়"
+    ],
+    "a": 2,
+    "e": "‘পড়ি’ কাজটি বোঝায়, তাই এটি ক্রিয়া।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "grammar",
+    "q": "‘নদী’ শব্দটি কোন পদ?",
+    "o": [
+      "বিশেষ্য",
+      "বিশেষণ",
+      "ক্রিয়া",
+      "অব্যয়"
+    ],
+    "a": 0,
+    "e": "‘নদী’ একটি ব্যক্তি, বস্তু বা স্থানের নামবাচক বিশেষ্য।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "literature",
+    "q": "‘আমার সোনার বাংলা’ গানটির রচয়িতা কে?",
+    "o": [
+      "কাজী নজরুল ইসলাম",
+      "রবীন্দ্রনাথ ঠাকুর",
+      "জসীমউদ্দীন",
+      "মাইকেল মধুসূদন দত্ত"
+    ],
+    "a": 1,
+    "e": "‘আমার সোনার বাংলা’ রবীন্দ্রনাথ ঠাকুর রচনা করেন।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "literature",
+    "q": "বাংলা ভাষার প্রথম সার্থক মহাকাব্য কোনটি?",
+    "o": [
+      "মেঘনাদবধ কাব্য",
+      "বিষাদ-সিন্ধু",
+      "সোনার তরী",
+      "পদ্মাবতী"
+    ],
+    "a": 0,
+    "e": "মাইকেল মধুসূদন দত্তের ‘মেঘনাদবধ কাব্য’ বাংলা সাহিত্যের প্রথম সার্থক মহাকাব্য হিসেবে স্বীকৃত।",
+    "d": "medium"
+  },
+  {
+    "category": "bangla",
+    "chapter": "literature",
+    "q": "‘বিদ্রোহী’ কবিতার কবি কে?",
+    "o": [
+      "সুকান্ত ভট্টাচার্য",
+      "কাজী নজরুল ইসলাম",
+      "জীবনানন্দ দাশ",
+      "শামসুর রাহমান"
+    ],
+    "a": 1,
+    "e": "‘বিদ্রোহী’ কাজী নজরুল ইসলামের বিখ্যাত কবিতা।",
+    "d": "easy"
+  },
+  {
+    "category": "bangla",
+    "chapter": "literature",
+    "q": "‘পথের পাঁচালী’ উপন্যাসের লেখক কে?",
+    "o": [
+      "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+      "শরৎচন্দ্র চট্টোপাধ্যায়",
+      "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+      "মানিক বন্দ্যোপাধ্যায়"
+    ],
+    "a": 0,
+    "e": "বিভূতিভূষণ বন্দ্যোপাধ্যায় ‘পথের পাঁচালী’ লিখেছেন।",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Choose the correct plural form of ‘child’. ",
+    "o": [
+      "childs",
+      "childes",
+      "children",
+      "childrens"
+    ],
+    "a": 2,
+    "e": "The irregular plural of child is children.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Choose the correct article: ‘___ honest person’. ",
+    "o": [
+      "A",
+      "An",
+      "The only",
+      "No article"
+    ],
+    "a": 1,
+    "e": "‘Honest’ begins with a vowel sound, so ‘an’ is used.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "What is the past tense of ‘go’?",
+    "o": [
+      "goed",
+      "gone",
+      "went",
+      "goes"
+    ],
+    "a": 2,
+    "e": "‘Go’ has the irregular simple past form ‘went’.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Choose the synonym of ‘rapid’. ",
+    "o": [
+      "slow",
+      "quick",
+      "quiet",
+      "weak"
+    ],
+    "a": 1,
+    "e": "‘Rapid’ means fast or quick.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Which word is an adjective in ‘The bright star shines’?",
+    "o": [
+      "The",
+      "bright",
+      "star",
+      "shines"
+    ],
+    "a": 1,
+    "e": "‘Bright’ describes the noun ‘star’, so it is an adjective.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Choose the correct form: ‘She ___ to school every day.’",
+    "o": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "a": 1,
+    "e": "With third-person singular ‘she’ in the simple present, use ‘goes’.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "vocabulary",
+    "q": "What is the opposite of ‘ancient’?",
+    "o": [
+      "old",
+      "historic",
+      "modern",
+      "past"
+    ],
+    "a": 2,
+    "e": "‘Modern’ is the opposite of ‘ancient’.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "vocabulary",
+    "q": "What does ‘generous’ mean?",
+    "o": [
+      "Willing to give and share",
+      "Often late",
+      "Very noisy",
+      "Hard to see"
+    ],
+    "a": 0,
+    "e": "A generous person is willing to give or share freely.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Choose the correct comparative form of ‘good’. ",
+    "o": [
+      "gooder",
+      "more good",
+      "best",
+      "better"
+    ],
+    "a": 3,
+    "e": "The irregular comparative form of good is better.",
+    "d": "easy"
+  },
+  {
+    "category": "english",
+    "chapter": "grammar",
+    "q": "Which sentence is in the future tense?",
+    "o": [
+      "They played outside.",
+      "They play outside.",
+      "They will play outside.",
+      "They are playing outside."
+    ],
+    "a": 2,
+    "e": "‘Will play’ expresses a future action.",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "computer",
+    "q": "কম্পিউটারের CPU-এর পূর্ণরূপ কী?",
+    "o": [
+      "Central Processing Unit",
+      "Computer Primary Utility",
+      "Central Program User",
+      "Control Power Unit"
+    ],
+    "a": 0,
+    "e": "CPU-এর পূর্ণরূপ Central Processing Unit।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "computer",
+    "q": "বাইনারি সংখ্যা পদ্ধতিতে কোন অঙ্কগুলো ব্যবহৃত হয়?",
+    "o": [
+      "0 ও 1",
+      "0 থেকে 7",
+      "0 থেকে 9",
+      "1 থেকে 10"
+    ],
+    "a": 0,
+    "e": "বাইনারি পদ্ধতির ভিত্তি 2; এতে 0 ও 1 ব্যবহৃত হয়।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "internet",
+    "q": "ওয়েব ঠিকানার URL-এর পূর্ণরূপ কী?",
+    "o": [
+      "Universal Record Link",
+      "Uniform Resource Locator",
+      "Unified Route List",
+      "User Reference Login"
+    ],
+    "a": 1,
+    "e": "URL-এর পূর্ণরূপ Uniform Resource Locator।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "internet",
+    "q": "HTTPS-এ ‘S’ কী বোঝায়?",
+    "o": [
+      "Simple",
+      "Secure",
+      "System",
+      "Server"
+    ],
+    "a": 1,
+    "e": "HTTPS-এ S হলো Secure; এটি এনক্রিপ্ট করা সংযোগ নির্দেশ করে।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "computer",
+    "q": "কম্পিউটারে তথ্যের মৌলিক একক কোনটি?",
+    "o": [
+      "বাইট",
+      "বিট",
+      "কিলোবাইট",
+      "পিক্সেল"
+    ],
+    "a": 1,
+    "e": "বিট হলো ডিজিটাল তথ্যের ক্ষুদ্রতম মৌলিক একক।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "internet",
+    "q": "ইমেইল ঠিকানায় সাধারণত কোন চিহ্নটি থাকে?",
+    "o": [
+      "#",
+      "@",
+      "&",
+      "%"
+    ],
+    "a": 1,
+    "e": "ইমেইলে ব্যবহারকারীর নাম ও ডোমেইন আলাদা করতে @ ব্যবহৃত হয়।",
+    "d": "easy"
+  },
+  {
+    "category": "ict",
+    "chapter": "computer",
+    "q": "কম্পিউটারের অস্থায়ী কাজের মেমোরি কোনটি?",
+    "o": [
+      "ROM",
+      "RAM",
+      "SSD",
+      "DVD"
+    ],
+    "a": 1,
+    "e": "RAM কম্পিউটারের অস্থায়ী বা volatile working memory।",
+    "d": "easy"
+  }
+]
