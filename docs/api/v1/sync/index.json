@@ -1,0 +1,1060 @@
+{
+  "server_version": 2,
+  "synced_at": "2026-12-24T00:00:00Z",
+  "has_more": false,
+  "categories": [
+    {
+      "id": "cat_math",
+      "name_bn": "গণিত",
+      "name_en": "Mathematics",
+      "icon": "calculate",
+      "color_hex": "#1D4ED8",
+      "sort_order": 1,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cat_science",
+      "name_bn": "বিজ্ঞান",
+      "name_en": "Science",
+      "icon": "science",
+      "color_hex": "#059669",
+      "sort_order": 2,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cat_bangla",
+      "name_bn": "বাংলা",
+      "name_en": "Bangla",
+      "icon": "menu_book",
+      "color_hex": "#B45309",
+      "sort_order": 3,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cat_english",
+      "name_bn": "ইংরেজি",
+      "name_en": "English",
+      "icon": "translate",
+      "color_hex": "#7C3AED",
+      "sort_order": 4,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "cat_ict",
+      "name_bn": "তথ্য ও যোগাযোগ প্রযুক্তি",
+      "name_en": "ICT",
+      "icon": "computer",
+      "color_hex": "#0369A1",
+      "sort_order": 5,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chap_algebra",
+      "category_id": "cat_math",
+      "name_bn": "algebra",
+      "name_en": "algebra",
+      "sort_order": 1,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_geometry",
+      "category_id": "cat_math",
+      "name_bn": "geometry",
+      "name_en": "geometry",
+      "sort_order": 2,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_calculus",
+      "category_id": "cat_math",
+      "name_bn": "calculus",
+      "name_en": "calculus",
+      "sort_order": 3,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_physics",
+      "category_id": "cat_science",
+      "name_bn": "physics",
+      "name_en": "physics",
+      "sort_order": 4,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_chemistry",
+      "category_id": "cat_science",
+      "name_bn": "chemistry",
+      "name_en": "chemistry",
+      "sort_order": 5,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_biology",
+      "category_id": "cat_science",
+      "name_bn": "biology",
+      "name_en": "biology",
+      "sort_order": 6,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_grammar",
+      "category_id": "cat_bangla",
+      "name_bn": "grammar",
+      "name_en": "grammar",
+      "sort_order": 7,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_literature",
+      "category_id": "cat_bangla",
+      "name_bn": "literature",
+      "name_en": "literature",
+      "sort_order": 8,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_vocabulary",
+      "category_id": "cat_english",
+      "name_bn": "vocabulary",
+      "name_en": "vocabulary",
+      "sort_order": 9,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_computer",
+      "category_id": "cat_ict",
+      "name_bn": "computer",
+      "name_en": "computer",
+      "sort_order": 10,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "chap_internet",
+      "category_id": "cat_ict",
+      "name_bn": "internet",
+      "name_en": "internet",
+      "sort_order": 11,
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_001",
+      "category_id": "cat_math",
+      "chapter_id": "chap_algebra",
+      "question_text": "যদি 3x + 5 = 20 হয়, x কত?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "15"
+      ],
+      "correct_index": 1,
+      "explanation": "3x = 15, তাই x = 5।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_002",
+      "category_id": "cat_math",
+      "chapter_id": "chap_algebra",
+      "question_text": "(a + b)² এর বিস্তৃতি কোনটি?",
+      "options": [
+        "a² + b²",
+        "a² + 2ab + b²",
+        "a² − 2ab + b²",
+        "2a + 2b"
+      ],
+      "correct_index": 1,
+      "explanation": "বর্গের সূত্রে (a+b)² = a² + 2ab + b²।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_003",
+      "category_id": "cat_math",
+      "chapter_id": "chap_algebra",
+      "question_text": "x² − 9 এর উৎপাদক কোনটি?",
+      "options": [
+        "(x−3)(x+3)",
+        "(x−9)(x+1)",
+        "(x−3)²",
+        "(x+9)(x−1)"
+      ],
+      "correct_index": 0,
+      "explanation": "বর্গের অন্তর: x²−3² = (x−3)(x+3)।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_004",
+      "category_id": "cat_math",
+      "chapter_id": "chap_algebra",
+      "question_text": "2x = 14 হলে x-এর মান কত?",
+      "options": [
+        "6",
+        "7",
+        "12",
+        "16"
+      ],
+      "correct_index": 1,
+      "explanation": "উভয় পক্ষকে 2 দিয়ে ভাগ করলে x = 7।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_005",
+      "category_id": "cat_math",
+      "chapter_id": "chap_algebra",
+      "question_text": "x + y = 10 এবং x − y = 2 হলে x কত?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correct_index": 2,
+      "explanation": "সমীকরণ দুটি যোগ করলে 2x = 12, তাই x = 6।",
+      "difficulty": "medium",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_006",
+      "category_id": "cat_math",
+      "chapter_id": "chap_geometry",
+      "question_text": "ত্রিভুজের তিন কোণের সমষ্টি কত?",
+      "options": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "correct_index": 1,
+      "explanation": "ইউক্লিডীয় জ্যামিতিতে ত্রিভুজের অন্তঃকোণগুলোর সমষ্টি 180°।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_007",
+      "category_id": "cat_math",
+      "chapter_id": "chap_geometry",
+      "question_text": "ব্যাসার্ধ r হলে বৃত্তের ক্ষেত্রফল কত?",
+      "options": [
+        "2πr",
+        "πr²",
+        "πd",
+        "r²/2"
+      ],
+      "correct_index": 1,
+      "explanation": "বৃত্তের ক্ষেত্রফলের সূত্র πr²।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_008",
+      "category_id": "cat_math",
+      "chapter_id": "chap_geometry",
+      "question_text": "সমকোণী ত্রিভুজে অতিভুজের বর্গ সমান—",
+      "options": [
+        "অপর দুই বাহুর যোগফল",
+        "অপর দুই বাহুর বর্গের যোগফল",
+        "দুই বাহুর গুণফল",
+        "ক্ষেত্রফলের দ্বিগুণ"
+      ],
+      "correct_index": 1,
+      "explanation": "পিথাগোরাসের উপপাদ্য অনুযায়ী c² = a² + b²।",
+      "difficulty": "medium",
+      "language": "en",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_009",
+      "category_id": "cat_math",
+      "chapter_id": "chap_geometry",
+      "question_text": "একটি বর্গের বাহু 6 সেমি হলে পরিসীমা কত?",
+      "options": [
+        "12 সেমি",
+        "24 সেমি",
+        "36 সেমি",
+        "18 সেমি"
+      ],
+      "correct_index": 1,
+      "explanation": "বর্গের পরিসীমা 4 × বাহু = 4 × 6 = 24 সেমি।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_010",
+      "category_id": "cat_math",
+      "chapter_id": "chap_calculus",
+      "question_text": "যদি y = x² হয়, dy/dx কত?",
+      "options": [
+        "2x",
+        "x",
+        "x²",
+        "2"
+      ],
+      "correct_index": 0,
+      "explanation": "ঘাতের সূত্রে d(xⁿ)/dx = nxⁿ⁻¹, তাই উত্তর 2x।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_011",
+      "category_id": "cat_science",
+      "chapter_id": "chap_physics",
+      "question_text": "শূন্যস্থানে আলোর বেগ প্রায় কত?",
+      "options": [
+        "3×10⁶ m/s",
+        "3×10⁸ m/s",
+        "3×10¹⁰ m/s",
+        "300 m/s"
+      ],
+      "correct_index": 1,
+      "explanation": "শূন্যস্থানে আলোর বেগ প্রায় 3×10⁸ মিটার/সেকেন্ড।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_012",
+      "category_id": "cat_science",
+      "chapter_id": "chap_physics",
+      "question_text": "বল পরিমাপের SI একক কোনটি?",
+      "options": [
+        "জুল",
+        "ওয়াট",
+        "নিউটন",
+        "পাস্কাল"
+      ],
+      "correct_index": 2,
+      "explanation": "বল-এর SI একক নিউটন (N)।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_013",
+      "category_id": "cat_science",
+      "chapter_id": "chap_physics",
+      "question_text": "ওহমের সূত্র কোন সম্পর্কটি প্রকাশ করে?",
+      "options": [
+        "V = IR",
+        "P = VI²",
+        "F = ma²",
+        "E = mc"
+      ],
+      "correct_index": 0,
+      "explanation": "ওহমের সূত্র V = IR, যেখানে V বিভব, I তড়িৎপ্রবাহ, R রোধ।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_014",
+      "category_id": "cat_science",
+      "chapter_id": "chap_physics",
+      "question_text": "পৃথিবীর পৃষ্ঠে অভিকর্ষজ ত্বরণ প্রায় কত?",
+      "options": [
+        "9.8 m/s²",
+        "98 m/s²",
+        "0.98 m/s²",
+        "1.6 m/s²"
+      ],
+      "correct_index": 0,
+      "explanation": "পৃথিবীপৃষ্ঠে g-এর গড় মান প্রায় 9.8 m/s²।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_015",
+      "category_id": "cat_science",
+      "chapter_id": "chap_physics",
+      "question_text": "শব্দ কোন মাধ্যমে চলতে পারে না?",
+      "options": [
+        "বায়ু",
+        "পানি",
+        "লোহা",
+        "শূন্যস্থান"
+      ],
+      "correct_index": 3,
+      "explanation": "শব্দের চলাচলের জন্য বস্তু মাধ্যম দরকার; শূন্যস্থানে তা চলে না।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_016",
+      "category_id": "cat_science",
+      "chapter_id": "chap_chemistry",
+      "question_text": "পানির রাসায়নিক সংকেত কোনটি?",
+      "options": [
+        "CO₂",
+        "H₂O",
+        "O₂",
+        "NaCl"
+      ],
+      "correct_index": 1,
+      "explanation": "পানির একটি অণুতে দুইটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু থাকে।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_017",
+      "category_id": "cat_science",
+      "chapter_id": "chap_chemistry",
+      "question_text": "পরমাণুর কেন্দ্রকে কী বলা হয়?",
+      "options": [
+        "ইলেকট্রন",
+        "নিউক্লিয়াস",
+        "অরবিট",
+        "আয়ন"
+      ],
+      "correct_index": 1,
+      "explanation": "প্রোটন ও নিউট্রন পরমাণুর কেন্দ্রীয় নিউক্লিয়াসে থাকে।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_018",
+      "category_id": "cat_science",
+      "chapter_id": "chap_chemistry",
+      "question_text": "pH 7-এর কম হলে দ্রবণটি সাধারণত কেমন?",
+      "options": [
+        "ক্ষারীয়",
+        "অম্লীয়",
+        "নিরপেক্ষ",
+        "ধাতব"
+      ],
+      "correct_index": 1,
+      "explanation": "25°C তাপমাত্রায় pH 7-এর কম হলে দ্রবণ অম্লীয়।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_019",
+      "category_id": "cat_science",
+      "chapter_id": "chap_biology",
+      "question_text": "উদ্ভিদের সালোকসংশ্লেষণে কোন গ্যাস ব্যবহৃত হয়?",
+      "options": [
+        "অক্সিজেন",
+        "নাইট্রোজেন",
+        "কার্বন ডাই-অক্সাইড",
+        "হাইড্রোজেন"
+      ],
+      "correct_index": 2,
+      "explanation": "সালোকসংশ্লেষণে উদ্ভিদ কার্বন ডাই-অক্সাইড ও পানি ব্যবহার করে।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_020",
+      "category_id": "cat_science",
+      "chapter_id": "chap_biology",
+      "question_text": "মানবদেহে রক্ত পাম্প করে কোন অঙ্গ?",
+      "options": [
+        "ফুসফুস",
+        "হৃদ্‌যন্ত্র",
+        "যকৃৎ",
+        "বৃক্ক"
+      ],
+      "correct_index": 1,
+      "explanation": "হৃদ্‌যন্ত্র সংকোচন-প্রসারণের মাধ্যমে রক্ত সঞ্চালন করে।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_021",
+      "category_id": "cat_science",
+      "chapter_id": "chap_biology",
+      "question_text": "মানবদেহের বৃহত্তম অঙ্গ কোনটি?",
+      "options": [
+        "হৃদ্‌যন্ত্র",
+        "ত্বক",
+        "যকৃৎ",
+        "ফুসফুস"
+      ],
+      "correct_index": 1,
+      "explanation": "ত্বক মানবদেহের সবচেয়ে বড় অঙ্গ।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_022",
+      "category_id": "cat_science",
+      "chapter_id": "chap_biology",
+      "question_text": "DNA-এর পূর্ণরূপ কী?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Dinitrogen acid",
+        "Dynamic nuclear atom",
+        "Double nitrogen arrangement"
+      ],
+      "correct_index": 0,
+      "explanation": "DNA-এর পূর্ণরূপ Deoxyribonucleic acid।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_023",
+      "category_id": "cat_science",
+      "chapter_id": "chap_biology",
+      "question_text": "মানবদেহে অক্সিজেন বহনে প্রধান ভূমিকা রাখে—",
+      "options": [
+        "হিমোগ্লোবিন",
+        "ইনসুলিন",
+        "প্লাজমা এনজাইম",
+        "পিত্ত"
+      ],
+      "correct_index": 0,
+      "explanation": "লোহাযুক্ত হিমোগ্লোবিন লোহিত রক্তকণিকায় অক্সিজেন বহন করে।",
+      "difficulty": "medium",
+      "language": "en",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_024",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘সূর্য’ শব্দের একটি সমার্থক শব্দ কোনটি?",
+      "options": [
+        "শশী",
+        "রবি",
+        "নিশি",
+        "ধরা"
+      ],
+      "correct_index": 1,
+      "explanation": "‘রবি’ শব্দটি সূর্যের সমার্থক।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_025",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘সুন্দর’ শব্দের বিপরীত শব্দ কোনটি?",
+      "options": [
+        "মনোরম",
+        "কুৎসিত",
+        "সুশ্রী",
+        "আকর্ষণীয়"
+      ],
+      "correct_index": 1,
+      "explanation": "‘কুৎসিত’ হলো ‘সুন্দর’-এর বিপরীতার্থক শব্দ।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_026",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘বিদ্যালয়’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+      "options": [
+        "বিদ্যা + আলয়",
+        "বিদ + আলয়",
+        "বিদ্যা + লয়",
+        "বিদ + দালয়"
+      ],
+      "correct_index": 0,
+      "explanation": "বিদ্যা + আলয় মিলে বিদ্যালয় হয়েছে।",
+      "difficulty": "medium",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_027",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘যে দেশকে ভালোবাসে’—এক কথায় কী?",
+      "options": [
+        "দেশদ্রোহী",
+        "দেশপ্রেমিক",
+        "পর্যটক",
+        "প্রবাসী"
+      ],
+      "correct_index": 1,
+      "explanation": "দেশকে ভালোবাসেন যিনি, তিনি দেশপ্রেমিক।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_028",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘আমি বই পড়ি’ বাক্যে ক্রিয়া কোনটি?",
+      "options": [
+        "আমি",
+        "বই",
+        "পড়ি",
+        "কোনোটিই নয়"
+      ],
+      "correct_index": 2,
+      "explanation": "‘পড়ি’ কাজটি বোঝায়, তাই এটি ক্রিয়া।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_029",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_grammar",
+      "question_text": "‘নদী’ শব্দটি কোন পদ?",
+      "options": [
+        "বিশেষ্য",
+        "বিশেষণ",
+        "ক্রিয়া",
+        "অব্যয়"
+      ],
+      "correct_index": 0,
+      "explanation": "‘নদী’ একটি ব্যক্তি, বস্তু বা স্থানের নামবাচক বিশেষ্য।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_030",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_literature",
+      "question_text": "‘আমার সোনার বাংলা’ গানটির রচয়িতা কে?",
+      "options": [
+        "কাজী নজরুল ইসলাম",
+        "রবীন্দ্রনাথ ঠাকুর",
+        "জসীমউদ্দীন",
+        "মাইকেল মধুসূদন দত্ত"
+      ],
+      "correct_index": 1,
+      "explanation": "‘আমার সোনার বাংলা’ রবীন্দ্রনাথ ঠাকুর রচনা করেন।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_031",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_literature",
+      "question_text": "বাংলা ভাষার প্রথম সার্থক মহাকাব্য কোনটি?",
+      "options": [
+        "মেঘনাদবধ কাব্য",
+        "বিষাদ-সিন্ধু",
+        "সোনার তরী",
+        "পদ্মাবতী"
+      ],
+      "correct_index": 0,
+      "explanation": "মাইকেল মধুসূদন দত্তের ‘মেঘনাদবধ কাব্য’ বাংলা সাহিত্যের প্রথম সার্থক মহাকাব্য হিসেবে স্বীকৃত।",
+      "difficulty": "medium",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_032",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_literature",
+      "question_text": "‘বিদ্রোহী’ কবিতার কবি কে?",
+      "options": [
+        "সুকান্ত ভট্টাচার্য",
+        "কাজী নজরুল ইসলাম",
+        "জীবনানন্দ দাশ",
+        "শামসুর রাহমান"
+      ],
+      "correct_index": 1,
+      "explanation": "‘বিদ্রোহী’ কাজী নজরুল ইসলামের বিখ্যাত কবিতা।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_033",
+      "category_id": "cat_bangla",
+      "chapter_id": "chap_literature",
+      "question_text": "‘পথের পাঁচালী’ উপন্যাসের লেখক কে?",
+      "options": [
+        "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+        "মানিক বন্দ্যোপাধ্যায়"
+      ],
+      "correct_index": 0,
+      "explanation": "বিভূতিভূষণ বন্দ্যোপাধ্যায় ‘পথের পাঁচালী’ লিখেছেন।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_034",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Choose the correct plural form of ‘child’.",
+      "options": [
+        "childs",
+        "childes",
+        "children",
+        "childrens"
+      ],
+      "correct_index": 2,
+      "explanation": "The irregular plural of child is children.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_035",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Choose the correct article: ‘___ honest person’.",
+      "options": [
+        "A",
+        "An",
+        "The only",
+        "No article"
+      ],
+      "correct_index": 1,
+      "explanation": "‘Honest’ begins with a vowel sound, so ‘an’ is used.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_036",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "What is the past tense of ‘go’?",
+      "options": [
+        "goed",
+        "gone",
+        "went",
+        "goes"
+      ],
+      "correct_index": 2,
+      "explanation": "‘Go’ has the irregular simple past form ‘went’.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_037",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Choose the synonym of ‘rapid’.",
+      "options": [
+        "slow",
+        "quick",
+        "quiet",
+        "weak"
+      ],
+      "correct_index": 1,
+      "explanation": "‘Rapid’ means fast or quick.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_038",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Which word is an adjective in ‘The bright star shines’?",
+      "options": [
+        "The",
+        "bright",
+        "star",
+        "shines"
+      ],
+      "correct_index": 1,
+      "explanation": "‘Bright’ describes the noun ‘star’, so it is an adjective.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_039",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Choose the correct form: ‘She ___ to school every day.’",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "gone"
+      ],
+      "correct_index": 1,
+      "explanation": "With third-person singular ‘she’ in the simple present, use ‘goes’.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_040",
+      "category_id": "cat_english",
+      "chapter_id": "chap_vocabulary",
+      "question_text": "What is the opposite of ‘ancient’?",
+      "options": [
+        "old",
+        "historic",
+        "modern",
+        "past"
+      ],
+      "correct_index": 2,
+      "explanation": "‘Modern’ is the opposite of ‘ancient’.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_041",
+      "category_id": "cat_english",
+      "chapter_id": "chap_vocabulary",
+      "question_text": "What does ‘generous’ mean?",
+      "options": [
+        "Willing to give and share",
+        "Often late",
+        "Very noisy",
+        "Hard to see"
+      ],
+      "correct_index": 0,
+      "explanation": "A generous person is willing to give or share freely.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_042",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Choose the correct comparative form of ‘good’.",
+      "options": [
+        "gooder",
+        "more good",
+        "best",
+        "better"
+      ],
+      "correct_index": 3,
+      "explanation": "The irregular comparative form of good is better.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_043",
+      "category_id": "cat_english",
+      "chapter_id": "chap_grammar",
+      "question_text": "Which sentence is in the future tense?",
+      "options": [
+        "They played outside.",
+        "They play outside.",
+        "They will play outside.",
+        "They are playing outside."
+      ],
+      "correct_index": 2,
+      "explanation": "‘Will play’ expresses a future action.",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_044",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_computer",
+      "question_text": "কম্পিউটারের CPU-এর পূর্ণরূপ কী?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Primary Utility",
+        "Central Program User",
+        "Control Power Unit"
+      ],
+      "correct_index": 0,
+      "explanation": "CPU-এর পূর্ণরূপ Central Processing Unit।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_045",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_computer",
+      "question_text": "বাইনারি সংখ্যা পদ্ধতিতে কোন অঙ্কগুলো ব্যবহৃত হয়?",
+      "options": [
+        "0 ও 1",
+        "0 থেকে 7",
+        "0 থেকে 9",
+        "1 থেকে 10"
+      ],
+      "correct_index": 0,
+      "explanation": "বাইনারি পদ্ধতির ভিত্তি 2; এতে 0 ও 1 ব্যবহৃত হয়।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_046",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_internet",
+      "question_text": "ওয়েব ঠিকানার URL-এর পূর্ণরূপ কী?",
+      "options": [
+        "Universal Record Link",
+        "Uniform Resource Locator",
+        "Unified Route List",
+        "User Reference Login"
+      ],
+      "correct_index": 1,
+      "explanation": "URL-এর পূর্ণরূপ Uniform Resource Locator।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_047",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_internet",
+      "question_text": "HTTPS-এ ‘S’ কী বোঝায়?",
+      "options": [
+        "Simple",
+        "Secure",
+        "System",
+        "Server"
+      ],
+      "correct_index": 1,
+      "explanation": "HTTPS-এ S হলো Secure; এটি এনক্রিপ্ট করা সংযোগ নির্দেশ করে।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_048",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_computer",
+      "question_text": "কম্পিউটারে তথ্যের মৌলিক একক কোনটি?",
+      "options": [
+        "বাইট",
+        "বিট",
+        "কিলোবাইট",
+        "পিক্সেল"
+      ],
+      "correct_index": 1,
+      "explanation": "বিট হলো ডিজিটাল তথ্যের ক্ষুদ্রতম মৌলিক একক।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_049",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_internet",
+      "question_text": "ইমেইল ঠিকানায় সাধারণত কোন চিহ্নটি থাকে?",
+      "options": [
+        "#",
+        "@",
+        "&",
+        "%"
+      ],
+      "correct_index": 1,
+      "explanation": "ইমেইলে ব্যবহারকারীর নাম ও ডোমেইন আলাদা করতে @ ব্যবহৃত হয়।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    },
+    {
+      "id": "q_050",
+      "category_id": "cat_ict",
+      "chapter_id": "chap_computer",
+      "question_text": "কম্পিউটারের অস্থায়ী কাজের মেমোরি কোনটি?",
+      "options": [
+        "ROM",
+        "RAM",
+        "SSD",
+        "DVD"
+      ],
+      "correct_index": 1,
+      "explanation": "RAM কম্পিউটারের অস্থায়ী বা volatile working memory।",
+      "difficulty": "easy",
+      "language": "bn",
+      "updated_at": "2026-12-24T00:00:00Z",
+      "is_deleted": false
+    }
+  ]
+}
